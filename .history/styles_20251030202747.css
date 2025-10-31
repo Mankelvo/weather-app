@@ -1,0 +1,64 @@
+body{
+  background-color:rgb(52, 202, 52);
+  font-size:1.3rem;
+  width:100%;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+
+ align-items:center;
+
+}
+
+#weather-content{
+  background:white;
+  padding:10px;
+  margin-top:20px;
+  width:90%;
+  min-height:200px;
+  border:2px solid;
+  border-radius:10px;
+  display:flex;
+  flex-direction: column;
+  flex-wrap:wrap;
+  gap:20px;
+  color:black;
+}
+
+ .top-flex{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.top-flex 
+
+.weather-container{
+  margin-top:20px;
+  padding:10px;
+  width:90%;
+  border:2px solid;
+  border-radius:10px;
+  min-height:100px;
+  background:rgb(182, 240, 182);
+  display:flex;
+  flex-direction:row;
+  justify-content:space-evenly;
+  align-items:center;
+}
+
+.weather-elements select{
+  padding:10px;
+  font-size:1rem;
+}
+.weather-elements{
+  display:flex;
+  gap:20px;
+}
+#get-weather-btn{
+  padding:10px;
+  font-size:1.2rem;
+  cursor:pointer;
+}

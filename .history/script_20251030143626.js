@@ -1,0 +1,8 @@
+ async function getWeather(){
+    const apiKEY="c7ac579b803ca395e2a55069af06fdc9 ";
+    const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${apiKEY}`;
+
+    const response = await fetch(url);
+    const data = await JSON(response);
+    console.log(data);
+}
